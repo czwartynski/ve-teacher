@@ -1,5 +1,12 @@
 # Lista zmian
 
+## 2.2.0 (2026-12-25)
+
+- Zakres Nauki ułożony według podstawy programowej po zmianach z 2024 r. i Informatora CKE dla poziomu rozszerzonego. Lista punkt po punkcie: `testy/zakres.md`.
+- Sześć nowych działów: liczby rzeczywiste, wyrażenia wymierne, równania i układy, funkcje, planimetria, stereometria.
+- Nowe tematy w starych działach, między innymi twierdzenia sinusów i kosinusów, wzór Bayesa, twierdzenie o trzech ciągach, granice funkcji, własność Darboux, pochodna ilorazu i funkcji złożonej.
+- Razem 126 lekcji w 16 działach, każda z losowanymi zadaniami na trzech poziomach i prostym wyjaśnieniem.
+
 ## 2.1.0 (2026-12-25)
 
 - Nowa zakładka Nauka, która działa bez AI, bez klucza i bez internetu: 10 działów i 55 lekcji z losowanymi zadaniami.

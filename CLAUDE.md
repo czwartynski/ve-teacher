@@ -10,7 +10,7 @@ Wirtualny nauczyciel matematyki po polsku. Cała aplikacja to jeden plik `index.
 - Widoki: Rozwiąż, Zeszyt, Nauka, Trening, Zapisane, przełączane przez `#rozwiaz`, `#zeszyt`, `#nauka`, `#trening`, `#zapisane`.
 - Nauka działa bez AI i bez sieci. Lekcje są w `LEK`, zadania w `GEN[id](trudność 0-2)`, prostsze wyjaśnienia w `PROSTO`, wyjaśnienia kroków kalkulatora w `WHY`. Nowa lekcja musi mieć wpis w `LEK`, `GEN` i `PROSTO`. Wielomiany liczone są na dokładnych ułamkach (BigInt), nie na liczbach zmiennoprzecinkowych.
 - Nauka ma trzy tryby (`mode`): `5` dla dziecka (dział `maluch`, obrazki, wybór z przycisków, a trudne tematy tylko przez `PROSTO`), `s` powoli (odsłanianie po jednym kroku, łatwiejsze zadania), `l` liceum. Postęp każdego trybu jest osobny (`nkey`).
-- Zakres liceum rozszerzonego i braki: `testy/zakres.md`. Aktualizuj po dodaniu lekcji.
+- Zakres matury rozszerzonej według podstawy programowej i CKE, z brakami: `testy/zakres.md` (tam są źródła). Kolejność działów ustala `MOD`. Aktualizuj po dodaniu lekcji.
 - Menu pod prawym przyciskiem lub przytrzymaniem palca: „Skąd to się wzięło?” i „Nie rozumiem”. W Nauce odpowiada aplikacja (`unroll`, `expandBack`), w zadaniach od AI pyta AI o ten fragment.
 - W stronie na claude.ai działa tylko Claude (`claude.use`). Gemini, DeepSeek i OpenRouter działają wyłącznie poza nią.
 - Wzory od AI to zwykły tekst (`x^2`, `sqrt(x)`, `(a)/(b)`), nie LaTeX. Ten sam parser je wyświetla, liczy i rysuje. Opis zapisu dla AI jest w `WZ`.
