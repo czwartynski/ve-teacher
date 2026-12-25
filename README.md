@@ -6,6 +6,7 @@ Wirtualny nauczyciel matematyki po polsku. Robisz zdjęcie zadania, a aplikacja 
 
 - **Rozwiąż:** kroki, wykresy i rysunki, podpowiedzi, „Nie rozumiem” przy każdym kroku.
 - **Zeszyt:** wskazuje, w której linijce własnego rozwiązania jest błąd.
+- **Nauka:** 11 działów i 55 lekcji bez AI i bez internetu, w trzech trybach: dla pięciolatka, powoli i liceum. Kalkulator wielomianów rozpisuje kroki.
 - **Trening:** zadania z wybranego działu z dopasowaną trudnością.
 
 ## Uruchomienie
