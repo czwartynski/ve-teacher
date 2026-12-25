@@ -2,7 +2,7 @@
 
 ## 2.1.0 (2026-12-25)
 
-- Nowa zakładka Nauka, która działa bez AI, bez klucza i bez internetu: 11 działów i 55 lekcji z losowanymi zadaniami.
+- Nowa zakładka Nauka, która działa bez AI, bez klucza i bez internetu: 10 działów i 55 lekcji z losowanymi zadaniami.
 - Najobszerniejszy dział to wielomiany: 18 lekcji i kalkulator, który rozpisuje rozkład, równania, nierówności i dzielenie.
 - Trzy tryby nauki: dla pięciolatka z obrazkami, powoli po jednym kroku i liceum.
 - Prawy przycisk albo przytrzymanie palca na fragmencie: „Skąd to się wzięło?” i „Nie rozumiem”.
