@@ -1,0 +1,7 @@
+# Apache: poprawny typ manifestu i brak starych kopii po aktualizacji. Na nginx ten plik jest pomijany.
+AddType application/manifest+json .webmanifest
+<IfModule mod_headers.c>
+<FilesMatch "^(index\.html|sw\.js|manifest\.webmanifest)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
